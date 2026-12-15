@@ -135,8 +135,8 @@ Both dashboards share a cohesive, executive-friendly warm gold/earth-tone aesthe
 
 ## 👤 Author
 
-**\[Your Name\]**
+**\[Sreehari P\]**
 
 *Data Analyst | SQL • Python • Power BI • Excel*
 
-[LinkedIn](https://linkedin.com/in/your-profile) • [Portfolio](https://your-portfolio-link.com)
+[LinkedIn]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/sreehari-p-a82916251/) 
