@@ -75,13 +75,13 @@ Both dashboards share a cohesive, executive-friendly warm gold/earth-tone aesthe
 
 * **Features:** Custom navigation buttons (`Dashboard` / `Data`), KPI cards with visual accent bars, combo line-and-column chart for *Revenue & Units by Product*, area line chart for *Monthly Revenue Trend*, and dynamic cross-filtering across all visuals.
 
-*(Tip: Replace the path below with your actual screenshot path in the repo)*
+* ![Power BI Dashboard](assets/powerbi_dashboard.png)
 
 #### 🔹 Microsoft Excel Dashboard (`Sales Perform Dashboard.xlsx`)
 
 * **Features:** Built entirely with Pivot Tables, Pivot Charts, custom macro/hyperlink navigation buttons (`DASHBOARD`, `DATA`, `PIVOT TABLE`, `RESET`), custom KPI cards with icons, and synchronized Excel Slicers.
 
-*(Tip: Replace the path below with your actual screenshot path in the repo)*
+* ![Excel Dashboard](assets/excel_dashboard.png)
 
 ## 📂 Repository Structure
 
